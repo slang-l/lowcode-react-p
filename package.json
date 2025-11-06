@@ -1,0 +1,28 @@
+{
+  "name": "lowcode-react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clinet:dev": "pnpm --filter @lowcode/clinet dev",
+    "server:dev": "pnpm --filter @lowcode/server start:dev",
+    "shared:build": "pnpm --filter @lowcode/shared build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "devDependencies": {
+    "@types/lodash": "^4.17.20",
+    "@types/node": "^20.19.24",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.1.0",
+    "antd": "^5.28.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
