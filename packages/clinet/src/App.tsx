@@ -1,12 +1,9 @@
-import './App.css'
-import { a } from '@lowcode/shared'
+import { Button } from 'antd'
 
 function App() {
 
   return (
-    <>
-    {a}
-    </>
+    <Button type='primary'>Click me</Button>
   )
 }
 
